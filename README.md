@@ -65,6 +65,12 @@ css/styles.css    Estilos (modo claro/oscuro, adaptable a móvil)
 js/data.js        Modelo de datos, persistencia, datos de ejemplo y agregaciones
 js/charts.js      Gráficos SVG sin dependencias
 js/kpi.js         Cálculo de KPI y recomendaciones
-js/app.js         Interfaz y acciones
+js/ui-core.js             Utilidades de interfaz compartidas (formato, diálogos, persistencia)
+js/views-resumen-meses.js Vistas Resumen, Meses y modal de detalle mensual
+js/views-movs.js          Formularios y vista de Movimientos
+js/views-plan.js          Vista de Planificación
+js/views-kpi-config.js    Vistas de KPI y Configuración
+js/actions.js             Acciones de botones y exportaciones (CSV/JSON)
+js/app.js         Estado global, router de pestañas y listeners de eventos
 tools/build_artifact.py  Genera la versión de una sola página para claude.ai
 ```
